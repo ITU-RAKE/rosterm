@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=ROSTerm
+GenericName=ROS2 Terminal
+Comment=Clean terminal application for ROS2 developers
+Exec=/usr/local/bin/rosterm-gui
+Icon=/usr/share/pixmaps/ros2term.png
+Terminal=false
+Categories=Development;Utility;System;
+Keywords=terminal;ros2;developer;console;
+StartupWMClass=ros2term
